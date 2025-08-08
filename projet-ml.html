@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Machine Learning - Classification</title>
+    <link rel="stylesheet" href="assets/css/styles.css"> <!-- ton CSS global -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #007BFF;
+            text-align: center;
+        }
+        .tools {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 15px 0;
+        }
+        .tool {
+            background: #eee;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        .images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .images img {
+            width: 100%;
+            border-radius: 5px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        a.back {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 15px;
+            background: #007BFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        a.back:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Projet Machine Learning</h1>
+        <p><strong>Titre :</strong> Classification avec plusieurs modèles supervisés</p>
+
+        <h2>Présentation</h2>
+        <p>
+            Ce projet a été réalisé dans le cadre de mon apprentissage en Machine Learning.
+            Lobjectif est de prédire une variable cible à partir du dataset 
+            <em>Augmented_IndiaTransactMultiFacet2024.csv</em>, en testant différents modèles de classification.
+        </p>
+
+        <h2>Outils et technologies</h2>
+        <div class="tools">
+            <div class="tool">Python</div>
+            <div class="tool">Pandas</div>
+            <div class="tool">NumPy</div>
+            <div class="tool">Scikit-learn</div>
+            <div class="tool">Matplotlib</div>
+            <div class="tool">Seaborn</div>
+            <div class="tool">Imbalanced-learn</div>
+        </div>
+
+        <h2>Étapes principales</h2>
+        <ul>
+            <li>Chargement et exploration des données.</li>
+            <li>Nettoyage : suppression ou imputation des valeurs manquantes.</li>
+            <li>Analyse visuelle des données avec Matplotlib et Seaborn.</li>
+            <li>Prétraitement et équilibrage des classes (RandomOverSampler / RandomUnderSampler).</li>
+            <li>Entraînement de plusieurs modèles :
+                <ul>
+                    <li>Régression Logistique</li>
+                    <li>Random Forest</li>
+                    <li>Gradient Boosting</li>
+                    <li>Arbre de décision</li>
+                    <li>K-Nearest Neighbors</li>
+                    <li>Naive Bayes</li>
+                    <li>SVM</li>
+                </ul>
+            </li>
+            <li>Évaluation avec <code>accuracy_score</code>, <code>recall_score</code>, <code>f1_score</code> et matrice de confusion.</li>
+        </ul>
+
+        <h2>Résultats</h2>
+        <p>
+            Le meilleur modèle obtenu est <strong>[À compléter]</strong> avec une précision de <strong>[XX%]</strong>.
+        </p>
+
+      <h2>Fichier Python du projet</h2>
+<p>
+    Tu peux consulter le code complet du projet ici : 
+    <a href="C:\Users\ihebt\OneDrive\Bureau\portfolio-responsive-complete-main\assets\indian 2024.zip" target="_blank" download>
+        Télécharger le script Python
+    </a>
+</p>
+
+
+        <a href="index.html" class="back">← Retour au portfolio</a>
+    </div>
+</body>
+</html
+

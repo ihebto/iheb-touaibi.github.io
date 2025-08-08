@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet de fin d'études - Application Web Dashboard BI</title>
+    <link rel="stylesheet" href="assets/css/styles.css"> <!-- ton CSS global -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #007BFF;
+            text-align: center;
+        }
+        .tools {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 15px 0;
+        }
+        .tool {
+            background: #eee;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        .images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .images img {
+            width: 100%;
+            border-radius: 5px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        a.back {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 15px;
+            background: #007BFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        a.back:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Projet de fin d'études</h1>
+        <p><strong>Titre :</strong> Développement d’une application web avec un dashboard BI</p>
+
+        <h2>Présentation</h2>
+        <p>
+            Ce projet a été réalisé dans le cadre de mon diplôme en Business Intelligence. 
+            L’objectif était de développer une application web intégrant un tableau de bord interactif pour visualiser et analyser les indicateurs de performance de l’activité Fidelys (adhésion, réclamation, voyage, carte).
+        </p>
+
+        <h2>Outils et technologies</h2>
+        <div class="tools">
+            <div class="tool">Angular</div>
+            <div class="tool">Spring Boot</div>
+            <div class="tool">Power BI</div>
+            <div class="tool">SSIS</div>
+            <div class="tool">Visual Studio</div>
+        </div>
+
+        <h2>Fonctionnalités</h2>
+        <ul>
+            <li>Extraction, transformation et chargement des données avec SSIS.</li>
+            <li>Création de dashboards interactifs sous Power BI.</li>
+            <li>Intégration des dashboards dans une application web Angular/Spring Boot.</li>
+            <li>Visualisation des indicateurs : adhésion, réclamation, voyage, carte.</li>
+        </ul>
+
+        <h2>Captures d’écran</h2>
+        <div class="images">
+            <img src="assets/img/dashboard1.jpg" alt="Dashboard BI - Vue générale">
+            <img src="assets/img/dashboard2.jpg" alt="Dashboard BI - Détail">
+            <img src="assets/img/dashboard3.jpg" alt="Dashboard BI - Graphiques">
+        </div>
+
+        <a href="index.html" class="back">← Retour au portfolio</a>
+    </div>
+</body>
+</html>
